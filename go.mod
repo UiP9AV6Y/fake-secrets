@@ -10,7 +10,7 @@ require (
 	github.com/lestrrat-go/jwx/v3 v3.5.1
 	github.com/oklog/run v1.2.0
 	github.com/pquerna/otp v1.5.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.61.0
 )
 
 require (
@@ -25,5 +25,5 @@ require (
 	github.com/lestrrat-go/option/v2 v2.0.0 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/valyala/fastjson v1.6.10 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )

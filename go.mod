@@ -10,7 +10,7 @@ require (
 	github.com/lestrrat-go/jwx/v3 v3.5.1
 	github.com/oklog/run v1.2.0
 	github.com/pquerna/otp v1.5.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (

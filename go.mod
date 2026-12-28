@@ -7,7 +7,7 @@ require (
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/google/uuid v1.6.0
 	github.com/jxskiss/base62 v1.1.0
-	github.com/lestrrat-go/jwx/v3 v3.5.1
+	github.com/lestrrat-go/jwx/v3 v3.5.2
 	github.com/oklog/run v1.2.0
 	github.com/pquerna/otp v1.5.0
 	golang.org/x/crypto v0.61.0
